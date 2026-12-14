@@ -1,0 +1,17 @@
+# ESP-IDF build output
+build/
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# Stray CMake output (from running cmake outside idf.py)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Editor / tooling
+.cache/
+.vscode/
+.idea/
+*.swp
+.DS_Store
